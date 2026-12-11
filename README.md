@@ -1,5 +1,5 @@
 - 👋 👋 Hi, I'm Mina, Senior Mobile Engineer
-- 👀I'm a mobile engineer with 7+ years of experience building and scaling production apps with **React Native, TypeScript, Swift, SwiftUI, UIKit, Combine.
+- 👀I'm a mobile engineer with 7+ years of experience building and scaling production apps with ** Swift, SwiftUI, UIKit, Combine.
 - 🌱 **Fintech:** white-label SDKs and CRM products for fintech clients, including crypto user profile management, with a focus on security,                       reliability and clean, protocol-oriented architecture., ...
 - 🌱 **SDK development:** reusable, white-label SDKs, including a computer vision SDK built with OpenCV, POS Devices Low Level communication                               between Mobile and POS through BLE Technology
 - 📫 How to reach me on linkedin https://linkedin.com/in/mina-shehata-143461125
